@@ -66,28 +66,6 @@
     "license": "OFL-1.1"
   },
   {
-    "file": "AvelaText-Bold.ttf",
-    "passed": true,
-    "approvedSourceSHA256": "9b8bc31a9e5aa08963e1cba26915a9225e22e2afe2c90e1f7a996b9de89c0def",
-    "publishedSHA256": "8359a4507357dd01295bf3aa9b083a08ddef84889703483da902a92a338cbb16",
-    "unchangedOutlinesAndLayout": true,
-    "webfontRoundTrip": true,
-    "embeddingAllowed": true,
-    "shapingCases": 40,
-    "license": "CC-BY-3.0"
-  },
-  {
-    "file": "AvelaText-Medium.ttf",
-    "passed": true,
-    "approvedSourceSHA256": "47ca19c7edbabcb6a61472bd99a4d5c1e4f206ea34ce41f7a1173b51b3159657",
-    "publishedSHA256": "b7bfaff0a80d2210b4c73849c39adf1a3d7b60234de6b558a8053df4387a6798",
-    "unchangedOutlinesAndLayout": true,
-    "webfontRoundTrip": true,
-    "embeddingAllowed": true,
-    "shapingCases": 40,
-    "license": "CC-BY-3.0"
-  },
-  {
     "file": "AvelaText-Regular.ttf",
     "passed": true,
     "approvedSourceSHA256": "ba8045c537fea878d96f8c69aa7b8119ad1396dea662f7815ec9f8cfe02f40af",
@@ -103,17 +81,6 @@
     "passed": true,
     "approvedSourceSHA256": "f08ca0e56040b8a0bc2d178cf84b9005d9e91967971be5cadd1ad10d6f13141d",
     "publishedSHA256": "512001460a4fe3364401b6ba9b08aa695bfe6b8ccd4672f41fb6fc9851221172",
-    "unchangedOutlinesAndLayout": true,
-    "webfontRoundTrip": true,
-    "embeddingAllowed": true,
-    "shapingCases": 40,
-    "license": "CC-BY-3.0"
-  },
-  {
-    "file": "AvelaRechnen-Bold.ttf",
-    "passed": true,
-    "approvedSourceSHA256": "084bfc451a18da266e61de598a4ae733e8cd4269e87bece1ec0bd167d9dd300d",
-    "publishedSHA256": "1fcb4ac976474140768cfeb9e5f3967a5d9d5092c0cf9ddd19b071fc61bffcd1",
     "unchangedOutlinesAndLayout": true,
     "webfontRoundTrip": true,
     "embeddingAllowed": true,
@@ -174,6 +141,39 @@
     "embeddingAllowed": true,
     "shapingCases": 40,
     "license": "OFL-1.1"
+  },
+  {
+    "file": "AvelaText-Bold.ttf",
+    "passed": true,
+    "approvedSourceSHA256": "eb1a008febd86dd56ee948d406ecec66aa243e2bb9264d006084ad731af006a1",
+    "publishedSHA256": "cc9fe54cdb5e448553d81cbbe0c1d315ae884682873a1eccb3d1182dd103abdc",
+    "unchangedOutlinesAndLayout": true,
+    "webfontRoundTrip": true,
+    "embeddingAllowed": true,
+    "shapingCases": 40,
+    "license": "CC-BY-3.0"
+  },
+  {
+    "file": "AvelaText-Medium.ttf",
+    "passed": true,
+    "approvedSourceSHA256": "f1cbec50ad32bbc5813490d05851f5c54155caeb40c8f0f51a9b148e39de5f16",
+    "publishedSHA256": "e7bd4745297ef56fc486a2b37c4ac61e173710683396ceeffa4e42e62fac1c08",
+    "unchangedOutlinesAndLayout": true,
+    "webfontRoundTrip": true,
+    "embeddingAllowed": true,
+    "shapingCases": 40,
+    "license": "CC-BY-3.0"
+  },
+  {
+    "file": "AvelaRechnen-Bold.ttf",
+    "passed": true,
+    "approvedSourceSHA256": "2af1fa3a99b5d84dc7d65e5e13099c69ca5c3924b26abbaeda14b0c16c363550",
+    "publishedSHA256": "707a90e8b2735dd567198c3639842c9bda9462f36a671399a6e2746f02c81487",
+    "unchangedOutlinesAndLayout": true,
+    "webfontRoundTrip": true,
+    "embeddingAllowed": true,
+    "shapingCases": 40,
+    "license": "CC-BY-3.0"
   },
   {
     "file": "AvelaRechnenSpur-Regular.ttf",

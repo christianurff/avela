@@ -20,8 +20,10 @@ Insgesamt **20 Schnitte**, jeweils als TTF und WOFF2. Die Schriftdateien verwend
 die geprüften lokalen Entwürfe. In **v1.0.1** sind Medium, SemiBold und Bold von
 **Avela Buch auf Schriftversion 1.017** aktualisiert: weichere Bögen bei n/m/h/r
 und etwas größere Innenräume bei a/b/d/e/g/o/p/q. Textbreiten, Abstände und
-Rechenfunktionen bleiben erhalten. Die übrigen Schnitte bleiben auf 1.016 bzw.
-0.101. [Alle Änderungen](CHANGELOG.md).
+Rechenfunktionen bleiben erhalten. In **v1.0.2** haben Bindestrich, Minus,
+Halbgeviert- und Geviertstrich in **Avela Text Medium/Bold und Avela Rechnen Bold
+(Schriftversion 1.018)** die Strichstärke des Plus-Querbalkens. Die übrigen
+Schnitte bleiben auf 1.016 bzw. 0.101. [Alle Änderungen](CHANGELOG.md).
 
 ## Auf dem Computer installieren
 

@@ -1,5 +1,14 @@
 # Änderungen
 
+## v1.0.2 · 4. November 2026
+
+- Avela Text Medium, Avela Text Bold und Avela Rechnen Bold auf Schriftversion 1.018 aktualisiert.
+- Bindestrich, Minus, Halbgeviert- und Geviertstrich waren in diesen Schnitten nur verbreitert,
+  nicht verstärkt: 64 statt 76 (Medium) bzw. 92 Einheiten (Bold). Sie erhalten jetzt Stärke und
+  runde Enden des Plus-Querbalkens im selben Schnitt.
+- Linke und rechte Kante, Mitte, Vorschub, Abstände, Layoutfunktionen und alle übrigen Zeichen bleiben erhalten.
+- Die übrigen 17 Schnitte bleiben unverändert.
+
 ## v1.0.1 · 18. Oktober 2026
 
 - Avela Buch Medium, SemiBold und Bold auf Schriftversion 1.017 aktualisiert.
@@ -20,4 +29,5 @@
 - Schriftformen, Hinting, Abstände und Layoutfunktionen gegenüber den freigegebenen lokalen Dateien unverändert.
 
 Die Release-Nummer bezeichnet das öffentliche Paket. v1.0.0 enthielt die
-Schriftentwürfe 1.016 und 0.101. v1.0.1 ergänzt die drei Buch-Gewichte in 1.017.
+Schriftentwürfe 1.016 und 0.101. v1.0.1 ergänzt die drei Buch-Gewichte in 1.017,
+v1.0.2 die verstärkten Querstriche in 1.018.

@@ -79,32 +79,6 @@
   },
   {
     "family": "Avela Text",
-    "style": "Bold",
-    "weight": 700,
-    "cssStyle": "normal",
-    "designVersion": "1.016",
-    "license": "CC-BY-3.0",
-    "ttf": "fonts/ttf/AvelaText-Bold.ttf",
-    "woff2": "web/AvelaText-Bold.woff2",
-    "ttfSHA256": "8359a4507357dd01295bf3aa9b083a08ddef84889703483da902a92a338cbb16",
-    "woff2SHA256": "84080bd6e79f74f5d61465a2ca7279f9ba766c6640a86da22ca25a4269fbed94",
-    "characters": 479
-  },
-  {
-    "family": "Avela Text",
-    "style": "Medium",
-    "weight": 550,
-    "cssStyle": "normal",
-    "designVersion": "1.016",
-    "license": "CC-BY-3.0",
-    "ttf": "fonts/ttf/AvelaText-Medium.ttf",
-    "woff2": "web/AvelaText-Medium.woff2",
-    "ttfSHA256": "b7bfaff0a80d2210b4c73849c39adf1a3d7b60234de6b558a8053df4387a6798",
-    "woff2SHA256": "e55ed6fd5d73646814e1f1cd9677c33d472d28de5d13615a0f88e0df97ebc6b9",
-    "characters": 479
-  },
-  {
-    "family": "Avela Text",
     "style": "Regular",
     "weight": 400,
     "cssStyle": "normal",
@@ -127,19 +101,6 @@
     "woff2": "web/AvelaText-Light.woff2",
     "ttfSHA256": "512001460a4fe3364401b6ba9b08aa695bfe6b8ccd4672f41fb6fc9851221172",
     "woff2SHA256": "aae49f88170410eab0866d4be0acc4db6ab96e3f7863e45d92909e4d36644dbf",
-    "characters": 479
-  },
-  {
-    "family": "Avela Rechnen",
-    "style": "Bold",
-    "weight": 700,
-    "cssStyle": "normal",
-    "designVersion": "1.016",
-    "license": "CC-BY-3.0",
-    "ttf": "fonts/ttf/AvelaRechnen-Bold.ttf",
-    "woff2": "web/AvelaRechnen-Bold.woff2",
-    "ttfSHA256": "1fcb4ac976474140768cfeb9e5f3967a5d9d5092c0cf9ddd19b071fc61bffcd1",
-    "woff2SHA256": "1fb25bf3c0a881226443d952f51d19032c42682da4c6855ff2d666a59d682108",
     "characters": 479
   },
   {
@@ -206,6 +167,45 @@
     "ttfSHA256": "b0685f5aadd22d95d1400e6bdd947157cc29718961219738dc8a375fd7b4dc26",
     "woff2SHA256": "178c6423bba6d0227286115783c04a8fddda4b83adf17d91aafbda2bfe3d4b9f",
     "characters": 2667
+  },
+  {
+    "family": "Avela Text",
+    "style": "Bold",
+    "weight": 700,
+    "cssStyle": "normal",
+    "designVersion": "1.018",
+    "license": "CC-BY-3.0",
+    "ttf": "fonts/ttf/AvelaText-Bold.ttf",
+    "woff2": "web/AvelaText-Bold.woff2",
+    "ttfSHA256": "cc9fe54cdb5e448553d81cbbe0c1d315ae884682873a1eccb3d1182dd103abdc",
+    "woff2SHA256": "d42a52fd5155ca164554d75363fcbe00822543ab6f114b01a43f924750188b7f",
+    "characters": 479
+  },
+  {
+    "family": "Avela Text",
+    "style": "Medium",
+    "weight": 550,
+    "cssStyle": "normal",
+    "designVersion": "1.018",
+    "license": "CC-BY-3.0",
+    "ttf": "fonts/ttf/AvelaText-Medium.ttf",
+    "woff2": "web/AvelaText-Medium.woff2",
+    "ttfSHA256": "e7bd4745297ef56fc486a2b37c4ac61e173710683396ceeffa4e42e62fac1c08",
+    "woff2SHA256": "7afccb5e73f4f4f6c41ac3e8bee1627c41a2b389f5f2b9fb169beb36e7420449",
+    "characters": 479
+  },
+  {
+    "family": "Avela Rechnen",
+    "style": "Bold",
+    "weight": 700,
+    "cssStyle": "normal",
+    "designVersion": "1.018",
+    "license": "CC-BY-3.0",
+    "ttf": "fonts/ttf/AvelaRechnen-Bold.ttf",
+    "woff2": "web/AvelaRechnen-Bold.woff2",
+    "ttfSHA256": "707a90e8b2735dd567198c3639842c9bda9462f36a671399a6e2746f02c81487",
+    "woff2SHA256": "0428b0c1ea608bad943bbace1c0dc474d6a970097d831b2521a63b4d612fad4a",
+    "characters": 479
   },
   {
     "family": "Avela Rechnen Spur",
