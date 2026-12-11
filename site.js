@@ -58,7 +58,7 @@ style.addEventListener('change', render);
 size.addEventListener('input', render);
 sample.addEventListener('input', render);
 el('reset').addEventListener('click', () => { exampleText(); render(); });
-fetch('MANIFEST.json?v=1.0.1').then(response => {
+fetch('MANIFEST.json?v=1.0.3').then(response => {
   if (!response.ok) throw new Error('Manifest unavailable');
   return response.json();
 }).then(data => { manifest = data; chooseFamily(); }).catch(error => {

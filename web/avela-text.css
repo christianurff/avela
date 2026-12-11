@@ -4,23 +4,7 @@
    License notices: ../LICENSE.md and ../licenses/ */
 @font-face {
   font-family: "Avela Text";
-  src: url("AvelaText-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Avela Text";
-  src: url("AvelaText-Light.woff2") format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Avela Text";
-  src: url("AvelaText-Bold.woff2?v=1.018") format("woff2");
+  src: url("AvelaText-Bold.woff2?v=1.020") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -28,8 +12,24 @@
 
 @font-face {
   font-family: "Avela Text";
-  src: url("AvelaText-Medium.woff2?v=1.018") format("woff2");
+  src: url("AvelaText-Medium.woff2?v=1.020") format("woff2");
   font-weight: 550;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avela Text";
+  src: url("AvelaText-Regular.woff2?v=1.020") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avela Text";
+  src: url("AvelaText-Light.woff2?v=1.020") format("woff2");
+  font-weight: 300;
   font-style: normal;
   font-display: swap;
 }

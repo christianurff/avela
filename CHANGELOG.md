@@ -1,6 +1,22 @@
 # Änderungen
 
-## v1.0.2 · 4. November 2026
+## v1.0.3 · 12. Dezember 2026
+
+Alle 16 Schnitte von Avela Buch, Text und Rechnen haben die Schriftversion 1.020.
+Diese Ausgabe enthält auch die Änderungen aus dem Zwischenstand 1.018.
+
+- Avela Buch lässt vor dem kursiven y in „Teddy“ und „Pyramide“ mehr Platz.
+  In den aufrechten Schnitten steht das r näher am F. Ab Regular hat das ü nach dem T mehr Platz.
+- Avela Text und Rechnen setzen fe, fa, fo und kl etwas enger.
+  In Text Medium, Text Bold und Rechnen Bold sind die Umlautpunkte und der Satzpunkt runder.
+  In Bold haben die Punkte bei Tä, Tö und Tü etwas mehr Platz.
+- In Avela Rechnen Bold rückt das kompakte Dezimalkomma im festen Raster nach einer 2
+  um sieben Schrifteinheiten nach rechts. Die Ziffern bleiben in ihren Spalten.
+- Der Doppelpunkt, das mittige Geteiltzeichen und ÷ bleiben unverändert.
+  Die Zeichenbreiten bleiben gleich. Geänderte Paarabstände können einzelne Zeilenumbrüche verschieben.
+- Die vier Übungsschriften Spur und Start bleiben auf 0.101. Die Lizenzen bleiben unverändert.
+
+## v1.0.2 · Zwischenstand vom 4. November 2026
 
 - Avela Text Medium, Avela Text Bold und Avela Rechnen Bold auf Schriftversion 1.018 aktualisiert.
 - Bindestrich, Minus, Halbgeviert- und Geviertstrich waren in diesen Schnitten nur verbreitert,
@@ -30,4 +46,5 @@
 
 Die Release-Nummer bezeichnet das öffentliche Paket. v1.0.0 enthielt die
 Schriftentwürfe 1.016 und 0.101. v1.0.1 ergänzt die drei Buch-Gewichte in 1.017,
-v1.0.2 die verstärkten Querstriche in 1.018.
+v1.0.2 die verstärkten Querstriche in 1.018. Der Zwischenstand v1.0.2 ist
+in v1.0.3 enthalten und wurde nicht als eigenes GitHub-Release veröffentlicht.
