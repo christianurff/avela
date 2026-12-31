@@ -16,14 +16,14 @@ Lernangebote. Mit klaren Buchstaben, Rechenzeichen und Varianten zum Schreibenü
 | Avela Text Spur / Start | Deutsche Groß- und Kleinbuchstaben üben | Jeweils Regular |
 | Avela Rechnen Spur / Start | Ziffern 0–9 üben | Jeweils Regular |
 
-Das Paket **v1.0.3** enthält **20 Schnitte** als TTF und WOFF2. Die 16 Schnitte
-von Avela Buch, Text und Rechnen haben die Schriftversion **1.020**. Die vier
+Das Paket **v1.0.4** enthält **20 Schnitte** als TTF und WOFF2. Die 16 Schnitte
+von Avela Buch, Text und Rechnen haben die Schriftversion **1.021**. Die vier
 Übungsschriften Spur und Start bleiben auf 0.101.
 
-Bei Wörtern wie „Tür“, „Teddy“ und „klein“ sind die Abstände angepasst.
-In den kräftigeren Schnitten von Text und Rechnen sind die Umlautpunkte
-und der Satzpunkt runder. In Rechnen Bold steht das Komma in „2,2“ mittiger.
-Das Geteiltzeichen und die Breiten der Zahlenspalten bleiben unverändert.
+Avela Text und Rechnen haben gleichmäßigere Strichstärken und sauberere
+Anschlüsse. In den kräftigen Schnitten bleiben a, d und u am Fuß offen.
+In Avela Buch sind a, d, u, r und ß verfeinert. Zeichenbreiten und
+Zahlenspalten bleiben unverändert.
 [Alle Änderungen](CHANGELOG.md)
 
 ## Auf dem Computer installieren

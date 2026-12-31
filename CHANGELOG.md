@@ -1,5 +1,21 @@
 # Änderungen
 
+## v1.0.4 · 31. Dezember 2026
+
+Alle 16 Schnitte von Avela Buch, Text und Rechnen haben die Schriftversion 1.021.
+
+- Avela Text und Rechnen: Buchstaben und Ziffern sind auf den bisherigen Mittellinien neu gezeichnet.
+  Strichstärken sind gleichmäßiger, Anschlüsse sauberer und Enden einheitlich rund.
+- In Medium und Bold laufen a, d und u offen aus. O, 0 und 8 behalten offene Innenräume.
+- Akzente sitzen über Klein- und über Großbuchstaben jeweils auf einer Höhe.
+- In Text Bold und Rechnen Bold haben enge Buchstabenpaare etwas mehr Abstand.
+  Dadurch können sich dort einzelne Zeilenumbrüche verschieben.
+- Avela Buch: a, d und u enden in einem weichen Auslauf. Das r hat einen ruhigeren Bogen,
+  das ß ragt nur noch knapp über die Oberlängen.
+- Das Hinting für kleine Größen ist in allen 16 Schnitten neu erzeugt.
+- Zeichensatz, Zeichenbreiten, Zeilenhöhen, OpenType-Funktionen und Zahlenspalten bleiben unverändert.
+- Die vier Übungsschriften Spur und Start bleiben auf 0.101. Die Lizenzen bleiben unverändert.
+
 ## v1.0.3 · 12. Dezember 2026
 
 Alle 16 Schnitte von Avela Buch, Text und Rechnen haben die Schriftversion 1.020.
@@ -48,3 +64,4 @@ Die Release-Nummer bezeichnet das öffentliche Paket. v1.0.0 enthielt die
 Schriftentwürfe 1.016 und 0.101. v1.0.1 ergänzt die drei Buch-Gewichte in 1.017,
 v1.0.2 die verstärkten Querstriche in 1.018. Der Zwischenstand v1.0.2 ist
 in v1.0.3 enthalten und wurde nicht als eigenes GitHub-Release veröffentlicht.
+v1.0.4 enthält die Schriftversion 1.021.
